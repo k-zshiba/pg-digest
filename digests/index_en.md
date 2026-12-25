@@ -5,6 +5,7 @@
 A daily auto-generated PostgreSQL news digest based on Hacker News, GitHub, and mailing lists.
 
 ## December 2026
+- [2026-12-24](./en/2026-12/2026-12-24.md)
 - [2026-12-22](./en/2026-12/2026-12-22.md)
 - [2026-12-21](./en/2026-12/2026-12-21.md)
 - [2026-12-20](./en/2026-12/2026-12-20.md)
